@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+*.pid
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+.vite/
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.tgz
+coverage/

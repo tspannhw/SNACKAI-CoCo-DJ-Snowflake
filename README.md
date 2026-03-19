@@ -11,6 +11,10 @@ A DJ deck-styled React dashboard for monitoring and managing the Snowflake DEMO 
 - **Document** - AI-assisted documentation generation per table
 - **Query** - SQL query console with result display
 
+- ![DJUI](https://github.com/tspannhw/SNACKAI-CoCo-Quick/blob/main/images/dj1.png?raw=true)
+
+- 
+
 ## Quick Start
 
 ```bash
